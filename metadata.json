@@ -1,0 +1,6 @@
+{
+  "name": "Aura AI",
+  "description": "AI-powered personal assistant for device automation, smart calling, tasks, and system actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
